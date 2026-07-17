@@ -1,6 +1,6 @@
 # Motorcycle Parts Sales Analysis
 
-**SQL portfolio project** — analyzed $289K in motorcycle parts sales across 3 warehouses to identify a declining warehouse, an under-tapped high-value customer segment, and a fee-reduction opportunity worth ~$3.3K/quarter.
+Analyzed $289K in motorcycle parts sales across 3 warehouses to identify a declining warehouse, an under-tapped high-value customer segment, and a fee-reduction opportunity worth ~$3.3K/quarter.
 
 `MySQL` `SQL (CTEs, Window Functions)` · 1,000 orders · June–Aug 2021
 
